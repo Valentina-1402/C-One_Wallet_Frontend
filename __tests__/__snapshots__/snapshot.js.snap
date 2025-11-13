@@ -1,0 +1,593 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders homepage unchanged 1`] = `
+<div>
+  <div>
+    <div
+      class="sticky top-0 z-20 flex justify-between bg-primary-white px-[48px] pb-[28px] pt-[54px]"
+    >
+      <div
+        class="flex items-center"
+      >
+        <img
+          alt="Logo"
+          class="h-[30px] w-[150px]"
+          data-nimg="1"
+          decoding="async"
+          fetchpriority="high"
+          height="30"
+          src="/Logo-wallet.svg"
+          style="color: transparent;"
+          width="150"
+        />
+        <div
+          class="lg:pl-[155px]"
+        />
+      </div>
+    </div>
+    <div>
+      <div
+        class="mt-[100px] hidden lg:fixed lg:inset-y-0 lg:z-50 lg:flex lg:w-[320px] lg:flex-col"
+      >
+        <div
+          class="flex grow flex-col gap-y-5 overflow-y-auto bg-white shadow-sidebar"
+        >
+          <nav
+            class="flex flex-1 flex-col"
+          >
+            <ul
+              class="flex flex-1 flex-col gap-y-7"
+              role="list"
+            >
+              <li
+                class=""
+              >
+                <ul
+                  class="-mx-2 border-b-[1.75px] border-stepper py-[15px] pl-[48px] pr-6 first:pt-0 last:border-0"
+                  role="list"
+                >
+                  <li>
+                    <a
+                      class="text-primary-foreground font-semibold group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/dashboard"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-red h-6 w-6 shrink-0"
+                        viewBox="0 0 21 18"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M9.38306 0.278354C9.7768 -0.0927847 10.4412 -0.0927847 10.8666 0.278354L19.8665 8.1526C20.3341 8.56392 20.3798 9.27407 19.972 9.74164C19.5606 10.2092 18.8505 10.2549 18.3829 9.84711L10.1248 2.6198L1.86571 9.84711C1.39814 10.2549 0.687641 10.2092 0.278358 9.74164C-0.130784 9.27407 -0.0833939 8.56392 0.384247 8.1526L9.38306 0.278354Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M10.1252 2.62L18.0036 9.51333L18.0176 16.5902C18.0211 17.3671 17.3918 17.9999 16.6114 17.9999H13.7814C13.0044 17.9999 12.3751 17.3706 12.3751 16.5937V13.4894C12.3751 12.8672 11.8724 12.3645 11.2501 12.3645H9.00017C8.37792 12.3645 7.87519 12.8672 7.87519 13.4894V16.5937C7.87519 17.3706 7.2459 17.9999 6.46896 17.9999H3.66002C2.85144 17.9999 2.25344 17.3706 2.25309 16.5937L2.25098 9.50981L10.1252 2.62Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Overview
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-primary-alternate hover:font-semibold font-medium group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/dashboard/activity"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-gray-400 group-hover:text-red h-6 w-6 shrink-0"
+                        viewBox="0 0 23 18"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M5.625 2.25C5.625 1.00723 6.63398 0 7.875 0C9.11602 0 10.125 1.00723 10.125 2.25C10.125 3.49277 9.11602 4.5 7.875 4.5C6.63398 4.5 5.625 3.49277 5.625 2.25ZM18 4.5C18 3.25723 19.009 2.25 20.25 2.25C21.491 2.25 22.5 3.25723 22.5 4.5C22.5 5.74102 21.491 6.75 20.25 6.75C19.009 6.75 18 5.74102 18 4.5ZM22.5 15.75C22.5 16.991 21.491 18 20.25 18C19.009 18 18 16.991 18 15.75C18 14.509 19.009 13.5 20.25 13.5C21.491 13.5 22.5 14.509 22.5 15.75ZM0 10.6875C0 9.44648 1.00723 8.4375 2.25 8.4375C3.49277 8.4375 4.5 9.44648 4.5 10.6875C4.5 11.9285 3.49277 12.9375 2.25 12.9375C1.00723 12.9375 0 11.9285 0 10.6875Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M10.7414 5.73779C11.0859 5.66396 11.4445 5.59365 11.8102 5.59365C13.0793 5.59365 14.2359 6.09287 15.1254 6.86279L18.0117 4.71475C18.0996 5.5585 18.6199 6.24404 19.3406 6.56045L16.4578 8.67686C16.725 9.29209 16.8727 9.97412 16.8727 10.6562C16.8727 11.2362 16.7848 11.7671 16.623 12.2628L19.1543 13.7815C18.4758 14.1612 18.0117 14.8819 17.9977 15.7116L15.4629 14.1929C14.5418 15.121 13.2445 15.7503 11.8102 15.7503C9.40195 15.7503 7.38398 14.0663 6.87422 11.8128H4.19531C4.38867 11.4823 4.49766 11.0991 4.49766 10.6878C4.49766 10.2765 4.38867 9.89326 4.19531 9.53115H6.87422C7.13438 8.40264 7.79531 7.39717 8.70234 6.69053L7.67578 4.49326C7.74258 4.49678 7.80586 4.50029 7.87266 4.50029C8.63555 4.50029 9.31055 4.12061 9.71484 3.54053L10.7414 5.73779ZM11.8102 13.5003C13.3641 13.5003 14.6227 12.2417 14.6227 10.6562C14.6227 9.13389 13.3641 7.84365 11.8102 7.84365C10.2563 7.84365 8.96602 9.13389 8.96602 10.6562C8.96602 12.2417 10.2563 13.5003 11.8102 13.5003Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Activity
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-primary-alternate hover:font-semibold font-medium group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/dashboard/integrations"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-gray-400 group-hover:text-red h-6 w-6 shrink-0"
+                        fill="none"
+                        viewBox="0 0 24 19"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M14.4006 5.9041H11.8438V7.125C11.8438 7.78184 11.3465 8.3125 10.6562 8.3125C10.0328 8.3125 9.46875 7.78184 9.46875 7.125V5.9041H8.28125V7.125C8.28125 7.78184 7.78398 8.3125 7.09375 8.3125C6.47031 8.2791 5.90625 7.78184 5.90625 7.0916V4.7166C5.90625 4.09316 6.47031 3.5291 7.09375 3.5291H14.4006C14.9275 1.51369 16.7904 0 18.9688 0C21.6258 0 23.7187 2.12674 23.7187 4.75C23.7187 7.37363 21.6258 9.5 18.9688 9.5C16.7904 9.5 14.9275 7.98594 14.4006 5.9041ZM18.9688 7.125C20.3121 7.125 21.3437 6.05996 21.3437 4.75C21.3437 3.43818 20.3121 2.375 18.9688 2.375C17.6922 2.375 16.5938 3.43818 16.5938 4.75C16.5938 6.05996 17.6922 7.125 18.9688 7.125Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M9.31816 13.0625H11.875V11.875C11.875 11.2182 12.4057 10.6875 13.0625 10.6875C13.7193 10.6875 14.25 11.2182 14.25 11.875V13.0625H15.4375V11.8416C15.4375 11.2182 15.9682 10.6541 16.625 10.6875C17.2818 10.6875 17.8125 11.2182 17.8125 11.875V14.25C17.8125 14.9068 17.2818 15.4375 16.625 15.4375H9.31816C8.82461 17.4859 6.96172 19 4.75 19C2.12674 19 0 16.8736 0 14.25C0 11.6264 2.12674 9.5 4.75 9.5C6.96172 9.5 8.82461 11.0141 9.31816 13.0625ZM4.75 11.875C3.43818 11.875 2.375 12.94 2.375 14.25C2.375 15.56 3.43818 16.625 4.75 16.625C6.05996 16.625 7.125 15.56 7.125 14.25C7.125 12.94 6.05996 11.875 4.75 11.875Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Integrations
+                    </a>
+                  </li>
+                </ul>
+                <ul
+                  class="-mx-2 border-b-[1.75px] border-stepper py-[15px] pl-[48px] pr-6 first:pt-0 last:border-0"
+                  role="list"
+                >
+                  <li>
+                    <a
+                      class="text-primary-alternate hover:font-semibold font-medium group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/dashboard/wallets"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-gray-400 group-hover:text-red h-6 w-6 shrink-0"
+                        viewBox="0 0 16 18"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M9.65799 10.688H6.09294C2.72864 10.688 0 13.4163 0 16.7809C0 17.4539 0.545657 17.9999 1.21859 17.9999H14.533C15.206 18.0009 15.7509 17.456 15.7509 16.7809C15.7509 13.4163 13.0226 10.688 9.65799 10.688Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M12.3755 4.50026C12.3755 6.9856 10.361 9.00053 7.87526 9.00053C5.38957 9.00053 3.375 6.98596 3.375 4.50026C3.375 2.01457 5.38992 0 7.87526 0C10.361 0 12.3755 2.01492 12.3755 4.50026Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Wallets
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-primary-alternate hover:font-semibold font-medium group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/dashboard/transactions"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-gray-400 group-hover:text-red h-6 w-6 shrink-0"
+                        viewBox="0 0 23 20"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M20.0567 2.46604L19.2266 1.60117C18.8923 1.23497 18.8923 0.640933 19.2266 0.274739C19.5644 -0.0915731 20.1106 -0.0915731 20.4161 0.2747L22.7161 2.77557C22.9102 2.95144 23 3.19023 23 3.43878C23 3.68773 22.9102 3.9277 22.7161 4.06839L20.4161 6.56961C20.1106 6.96824 19.5644 6.96824 19.2266 6.56961C18.8923 6.23742 18.8923 5.64338 19.2266 5.27601L20.0567 4.34196H13.8C13.322 4.34196 12.9375 3.95505 12.9375 3.43878C12.9375 2.92095 13.322 2.50083 13.8 2.50083L20.0567 2.46604ZM9.16766 15.5975C9.67797 15.5975 10.0302 16.0508 10.0302 16.5354C10.0302 17.0865 9.67797 17.4734 9.16766 17.4734L2.94508 17.5085L3.74109 18.4074C4.10766 18.7748 4.10766 19.3688 3.74109 19.701C3.43562 20.0997 2.88937 20.0997 2.55264 19.701L0.252605 17.1998C0.09085 17.0591 -1.07803e-05 16.8207 9.59342e-10 16.5354C9.59342e-10 16.3205 0.0908859 16.0821 0.252641 15.9062L2.55264 13.405C2.88937 13.0415 3.43562 13.0415 3.74109 13.405C4.10766 13.7723 4.10766 14.3664 3.74109 14.6986L2.94472 15.6326L9.16766 15.5975Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M11.9297 3.43854C11.9297 4.56058 12.767 5.436 13.7984 5.436H17.288C17.4102 6.15511 17.7839 6.74133 18.305 7.1087C18.3661 7.20249 18.438 7.29238 18.5134 7.37836C19.243 8.17172 20.4289 8.17172 21.1584 7.37836L21.8484 6.62408V15.0071C21.8484 16.3867 20.817 17.5083 19.5484 17.5083H10.8552C10.9917 17.2269 11.0348 16.9104 11.0348 16.5352C11.0348 15.4487 10.2298 14.5029 9.16609 14.5029H5.70891C5.58672 13.8542 5.21297 13.268 4.69188 12.9006C4.63078 12.8068 4.55891 12.7169 4.48344 12.6309C3.75391 11.8376 2.56941 11.8376 1.83952 12.6309L1.14844 13.3852V5.0022C1.14844 3.62066 2.17805 2.50098 3.44844 2.50098H12.1417C12.0052 2.78158 11.9297 3.10049 11.9297 3.43854ZM3.44844 4.96703V7.46825C4.71703 7.46825 5.74844 6.38178 5.74844 4.96703H3.44844ZM19.5484 12.4707C18.2798 12.4707 17.2484 13.6275 17.2484 15.0071H19.5484V12.4707ZM11.4984 6.21764C9.56141 6.21764 8.04844 7.89814 8.04844 9.96947C8.04844 12.076 9.56141 13.7565 11.4984 13.7565C13.4031 13.7565 14.9484 12.076 14.9484 9.96947C14.9484 7.89814 13.4031 6.21764 11.4984 6.21764Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Transactions
+                    </a>
+                  </li>
+                </ul>
+                <ul
+                  class="-mx-2 border-b-[1.75px] border-stepper py-[15px] pl-[48px] pr-6 first:pt-0 last:border-0"
+                  role="list"
+                >
+                  <li>
+                    <a
+                      class="text-primary-alternate hover:font-semibold font-medium group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/dashboard/audit-trails"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-gray-400 group-hover:text-red h-6 w-6 shrink-0"
+                        viewBox="0 0 18 18"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M16.0714 2.57129C17.1362 2.57129 18 3.43513 18 4.49986V16.0713C18 17.136 17.1362 17.9999 16.0714 17.9999H14.7857C13.721 17.9999 12.8571 17.136 12.8571 16.0713V4.49986C12.8571 3.43513 13.721 2.57129 14.7857 2.57129H16.0714ZM3.21429 7.71415C4.27902 7.71415 5.14286 8.57799 5.14286 9.64272V16.0713C5.14286 17.136 4.27902 17.9999 3.21429 17.9999H1.92857C0.863437 17.9999 0 17.136 0 16.0713V9.64272C0 8.57799 0.863437 7.71415 1.92857 7.71415H3.21429Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M6.42969 1.92857C6.42969 0.863437 7.29353 0 8.35826 0H9.64397C10.7087 0 11.5725 0.863437 11.5725 1.92857V16.0714C11.5725 17.1362 10.7087 18 9.64397 18H8.35826C7.29353 18 6.42969 17.1362 6.42969 16.0714V1.92857Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Audit Trails
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-primary-alternate hover:font-semibold font-medium group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/dashboard/organization-settings"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-gray-400 group-hover:text-red h-6 w-6 shrink-0"
+                        viewBox="0 0 23 18"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M11.2465 11.25C13.2648 11.25 14.8711 9.61312 14.8711 7.59375C14.8711 5.57438 13.2349 3.9375 11.2465 3.9375C9.22816 3.9375 7.62188 5.57438 7.62188 7.59375C7.59023 9.61172 9.22852 11.25 11.2465 11.25ZM13.0043 12.375H9.4957C6.73594 12.375 4.5 14.4738 4.5 17.0613C4.5 17.5816 4.94648 18 5.49844 18H17.0016C17.5535 18 18 17.5816 18 17.0613C18 14.4738 15.7641 12.375 13.0043 12.375Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M4.5 5.625C6.0532 5.625 7.3125 4.3657 7.3125 2.8125C7.3125 1.2593 6.05391 0 4.5 0C2.9468 0 1.6875 1.2593 1.6875 2.8125C1.6875 4.3657 2.9468 5.625 4.5 5.625ZM18 5.625C19.5532 5.625 20.8125 4.3657 20.8125 2.8125C20.8125 1.2593 19.5539 0 18 0C16.4468 0 15.1875 1.2593 15.1875 2.8125C15.1875 4.3657 16.4461 5.625 18 5.625ZM19.4027 6.75H17.2287C16.7787 6.75 16.354 6.85677 15.968 7.03969C15.9891 7.22461 16.0242 7.40391 16.0242 7.59375C16.0242 8.77887 15.5749 9.85113 14.8584 10.6875H21.8791C22.2223 10.6875 22.5 10.3922 22.5 10.0301C22.5 8.21953 21.1148 6.75 19.4027 6.75ZM6.52148 7.03477C6.13828 6.82383 5.71641 6.75 5.26992 6.75H3.09656C1.38656 6.75 0 8.21953 0 10.0301C0 10.3922 0.277277 10.6875 0.619453 10.6875H7.63312C6.91664 9.85113 6.46734 8.77887 6.46734 7.59375C6.46523 7.40391 6.50039 7.22109 6.52148 7.03477Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Organization Settings
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li
+                class="mt-auto"
+              >
+                <ul
+                  class="-mx-2 space-y-1 py-[15px] pl-[48px] pr-6"
+                  role="list"
+                >
+                  <li>
+                    <a
+                      class="text-primary-alternate hover:font-semibold font-medium group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/help-and-support"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-gray-400 group-hover:text-red h-6 w-6 shrink-0"
+                        viewBox="0 0 22 22"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M6.83633 8.25H6.1875C4.66898 8.25 3.4375 9.48148 3.4375 11.0034V13.0569C3.4375 14.5793 4.6707 15.8125 6.1875 15.8125H6.875C7.63383 15.8125 8.25 15.1955 8.25 14.4349L8.21133 9.625C8.21133 8.86445 7.63125 8.25 6.83633 8.25ZM15.8125 8.25H15.125C14.3662 8.25 13.75 8.86617 13.75 9.62672V14.4332C13.75 15.198 14.3645 15.8125 15.125 15.8125H15.8125C17.331 15.8125 18.5625 14.5793 18.5625 13.0569V11.0043C18.5625 9.4832 17.3293 8.25 15.8125 8.25Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M11 0C4.85117 0 0.196926 5.11758 0.00089375 11L0 12.7188C0 13.2902 0.461914 13.75 0.992578 13.75C1.52324 13.75 2.0625 13.2902 2.0625 12.7188V11C2.0625 6.07148 6.0732 2.07109 11 2.07109C15.9285 2.07109 19.9375 6.07148 19.9375 11V17.1875C19.9375 18.1367 19.1679 18.9062 18.2188 18.9062H13.4621C13.1055 18.2918 12.448 17.875 11.6875 17.875H10.3898C9.39254 17.875 8.47773 18.5492 8.28996 19.5289C8.03516 20.8484 9.04063 22 10.2738 22H11.6875C12.4489 22 13.1068 21.5827 13.4638 20.9688H18.2188C20.307 20.9688 22 19.2758 22 17.1875V11C21.8023 5.11758 17.1488 0 11 0Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Help & Support
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="text-primary-alternate hover:font-semibold font-medium group flex gap-x-3 rounded-md px-2 py-4 text-[15px] leading-[26px]"
+                      href="/documentation"
+                    >
+                      <svg
+                        aria-hidden="true"
+                        class="text-gray-400 group-hover:text-red h-6 w-6 shrink-0"
+                        viewBox="0 0 16 18"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M3.375 13.5H14.0625C14.9945 13.5 15.75 12.7445 15.75 11.8125V1.6875C15.75 0.755508 14.9941 0 14.0625 0H3.375C1.51102 0 0 1.51102 0 3.375V14.625C0 16.489 1.51102 18 3.375 18H14.625C15.2462 18 15.75 17.4962 15.75 16.9066C15.75 16.2527 15.2473 15.75 14.625 15.75H3.42422C2.83676 15.75 2.31188 15.3204 2.25633 14.7354C2.19129 14.066 2.71723 13.5 3.375 13.5ZM5.03086 4.5H11.7809C12.1219 4.5 12.375 4.75313 12.375 5.0625C12.375 5.37187 12.1219 5.625 11.8125 5.625H5.03086C4.75313 5.625 4.5 5.37187 4.5 5.0625C4.5 4.75313 4.75313 4.5 5.03086 4.5ZM5.03086 6.75H11.7809C12.1219 6.75 12.375 7.00313 12.375 7.3125C12.375 7.62187 12.1219 7.875 11.8125 7.875H5.03086C4.75313 7.875 4.5 7.62187 4.5 7.3125C4.5 7.00313 4.75313 6.75 5.03086 6.75Z"
+                          fill="currentColor"
+                        />
+                        <path
+                          d="M14.0625 13.4998H3.375C2.75379 13.4998 2.25 14.0036 2.25 14.6248C2.25 15.2461 2.75379 15.7498 3.375 15.7498H14.625V13.3965C14.4176 13.4577 14.2594 13.4998 14.0625 13.4998Z"
+                          fill="currentColor"
+                          opacity="0.4"
+                        />
+                      </svg>
+                      Documentation
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a
+                  aria-controls="radix-:r0:"
+                  aria-expanded="false"
+                  aria-haspopup="dialog"
+                  class="flex items-center justify-between gap-x-4 bg-secondary-lighter py-5 pl-[48px] pr-6 leading-6"
+                  data-state="closed"
+                  href="#"
+                  type="button"
+                >
+                  <div
+                    class="flex"
+                  >
+                    <div
+                      class="text-lg font-semibold undefined sb-avatar"
+                      style="display: inline-block; vertical-align: middle; width: 38px; height: 38px; border-radius: 8px; font-family: Helvetica, Arial, sans-serif;"
+                    >
+                      <div
+                        class="text-lg font-semibold undefined sb-avatar__text"
+                        style="width: 38px; height: 38px; line-height: initial; text-align: center; color: rgb(255, 255, 255); background: rgb(228, 58, 63); border-radius: 8px;"
+                        title="Test Org"
+                      >
+                        <div
+                          style="display: table; table-layout: fixed; width: 100%; height: 100%;"
+                        >
+                          <span
+                            style="display: table-cell; vertical-align: middle; font-size: 100%; white-space: nowrap;"
+                          >
+                            <span />
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="ml-3"
+                    >
+                      <p
+                        class="font-medium text-[14px] text-primary-alternate"
+                      >
+                        Organization
+                      </p>
+                      <p
+                        class="text-[14px] font-semibold text-primary-foreground"
+                      >
+                        Test Org
+                      </p>
+                    </div>
+                  </div>
+                  <svg
+                    class="h-[7px] w-[12px]"
+                    fill="#3E3E3E"
+                    viewBox="0 0 12 7"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M5.39485 6.60515C5.72955 6.93986 6.27312 6.93986 6.60783 6.60515L11.749 1.46402C12.0837 1.12931 12.0837 0.585741 11.749 0.251032C11.4143 -0.0836773 10.8707 -0.0836773 10.536 0.251032L6 4.78701L1.46402 0.253709C1.12931 -0.0809999 0.585741 -0.0809999 0.251032 0.253709C-0.0836773 0.588419 -0.0836773 1.13199 0.251032 1.4667L5.39217 6.60783L5.39485 6.60515Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div
+        class="sticky top-0 z-40 flex items-center gap-x-6 bg-white p-4 shadow-sm sm:px-6 lg:hidden"
+      >
+        <button
+          class="-m-2.5 p-2.5 text-gray-700 lg:hidden"
+          type="button"
+        >
+          <span
+            class="sr-only"
+          >
+            Open sidebar
+          </span>
+          <svg
+            aria-hidden="true"
+            class="h-6 w-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <div
+          class="flex-1 text-sm font-semibold leading-6 text-gray-900"
+        >
+          GetPayed App
+        </div>
+      </div>
+      <main
+        class="pb-10 lg:pl-[20rem]"
+      >
+        <div
+          class="px-4 sm:px-6 lg:px-8 lg:pr-[100px]"
+        >
+          <section
+            class="flex"
+          >
+            <div
+              class="max-w-[542px]"
+            >
+              <p
+                class="text-primary-foreground text-[32px] mb-3 font-semibold"
+                role="heading"
+              >
+                Quick start guide
+              </p>
+            </div>
+          </section>
+          <section
+            class="mt-10 flex"
+          />
+          <section
+            class="mt-12"
+          >
+            <p
+              class="text-primary-foreground mb-6 text-[16px] font-semibold"
+            >
+              Next steps to get started
+            </p>
+            <div
+              class="grid grid-cols-2 gap-5"
+            >
+              <div
+                class="rounded-2xl border bg-card text-card-foreground shadow-sidebar"
+              >
+                <div
+                  class="flex flex-col space-y-1.5 p-10 pb-2"
+                >
+                  <h3
+                    class="text-[16px] font-semibold leading-6 tracking-tight text-primary-foreground"
+                  >
+                    Invite Team Members
+                  </h3>
+                </div>
+                <div
+                  class="p-10 pt-0 pb-0"
+                >
+                  <div>
+                    <p
+                      class="font-medium text-[14px] leading-5 text-grey-alternate"
+                    >
+                      Build a rock solid integration by getting your entire team involved with custom access permissions
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center p-10 pt-0 mt-10"
+                >
+                  <button
+                    class="inline-flex items-center justify-center text-[15px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ring-offset-background whitespace-nowrap border-[1.75px] border-input shadow-button h-10 py-2 px-4 rounded-lg"
+                  >
+                    Invite Member
+                  </button>
+                </div>
+              </div>
+              <div
+                class="rounded-2xl border bg-card text-card-foreground shadow-sidebar"
+              >
+                <div
+                  class="flex flex-col space-y-1.5 p-10 pb-2"
+                >
+                  <h3
+                    class="text-[16px] font-semibold leading-6 tracking-tight text-primary-foreground"
+                  >
+                    Request API Keys
+                  </h3>
+                </div>
+                <div
+                  class="p-10 pt-0 pb-0"
+                >
+                  <div>
+                    <p
+                      class="font-medium text-[14px] leading-5 text-grey-alternate"
+                    >
+                      Build a rock solid integration by getting your entire team involved with custom access permissions
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center p-10 pt-0 mt-10"
+                >
+                  <button
+                    class="inline-flex items-center justify-center text-[15px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ring-offset-background whitespace-nowrap border-[1.75px] border-input shadow-button h-10 py-2 px-4 rounded-lg"
+                  >
+                    Request API Keys
+                  </button>
+                </div>
+              </div>
+              <div
+                class="rounded-2xl border bg-card text-card-foreground shadow-sidebar"
+              >
+                <div
+                  class="flex flex-col space-y-1.5 p-10 pb-2"
+                >
+                  <h3
+                    class="text-[16px] font-semibold leading-6 tracking-tight text-primary-foreground"
+                  >
+                    Create and Manage Customers
+                  </h3>
+                </div>
+                <div
+                  class="p-10 pt-0 pb-0"
+                >
+                  <div>
+                    <p
+                      class="font-medium text-[14px] leading-5 text-grey-alternate"
+                    >
+                      Build a rock solid integration by getting your entire team involved with custom access permissions
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center p-10 pt-0 mt-10"
+                >
+                  <button
+                    class="inline-flex items-center justify-center text-[15px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ring-offset-background whitespace-nowrap border-[1.75px] border-input shadow-button h-10 py-2 px-4 rounded-lg"
+                  >
+                    Get Started
+                  </button>
+                </div>
+              </div>
+              <div
+                class="rounded-2xl border bg-card text-card-foreground shadow-sidebar"
+              >
+                <div
+                  class="flex flex-col space-y-1.5 p-10 pb-2"
+                >
+                  <h3
+                    class="text-[16px] font-semibold leading-6 tracking-tight text-primary-foreground"
+                  >
+                    Read API Documentation
+                  </h3>
+                </div>
+                <div
+                  class="p-10 pt-0 pb-0"
+                >
+                  <div>
+                    <p
+                      class="font-medium text-[14px] leading-5 text-grey-alternate"
+                    >
+                      Build a rock solid integration by getting your entire team involved with custom access permissions
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center p-10 pt-0 mt-10"
+                >
+                  <button
+                    class="inline-flex items-center justify-center text-[15px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ring-offset-background whitespace-nowrap border-[1.75px] border-input shadow-button h-10 py-2 px-4 rounded-lg"
+                  >
+                    View Documentation
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div
+              class="fixed inset-0 z-50 flex items-center justify-center bg-spinner transition-all duration-100 data-[state=closed]:animate-out data-[state=closed]:fade-out data-[state=open]:fade-in"
+            >
+              <div
+                class="flex flex-col items-center"
+              >
+                <div
+                  class="first-line:after:content-[' '] inline-block h-[64px] w-[64px] animate-spin rounded-full bg-white shadow-spinner after:m-[8px] after:block after:h-[48px] after:w-[48px] after:rounded-[50%] after:border-[4px] after:border-solid after:border-input after:border-l-red"
+                />
+                <p
+                  class="font-medium text-[15px] mt-[16px] text-center text-black-alternate"
+                />
+              </div>
+            </div>
+          </section>
+          <section
+            class="mt-[87px] flex items-center justify-between"
+          >
+            <p
+              class="font-medium text-base text-grey-alternate"
+            >
+              <span
+                class="text-primary-foreground"
+              >
+                Have a question?
+              </span>
+               
+              Contact our Help Center or contact us directly - We’re here to help
+            </p>
+            <button
+              class="inline-flex items-center justify-center text-[15px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none ring-offset-background whitespace-nowrap border-[1.75px] border-input shadow-button h-10 py-2 px-4 rounded-lg"
+            >
+              Contact Support
+            </button>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</div>
+`;

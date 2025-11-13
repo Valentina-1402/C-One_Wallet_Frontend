@@ -1,0 +1,153 @@
+import { useVerifyKyc } from "@/api/admin/kyc-verification/verify-kyc"
+import { yupResolver } from "@hookform/resolvers/yup"
+import { useForm } from "react-hook-form"
+import * as yup from "yup"
+
+import { GeneralModalPropTypes, GetKycVerification } from "@/types/types"
+import { reasonOptions } from "@/lib/data"
+import { Textarea } from "@/components/ui/textarea"
+import useNotification from "@/components/useNotification"
+
+import {
+  Form,
+  FormControl,
+  FormField,
+  FormItem,
+  FormLabel,
+  FormMessage,
+} from "../../Form"
+import { Typography } from "../../Typography"
+import { SelectInput } from "../../ui/ReactSelect"
+import { Button } from "../../ui/button"
+import {
+  DialogContent,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "../../ui/dialog"
+
+interface RejectKycProps extends GeneralModalPropTypes {
+  kycVerification: GetKycVerification
+}
+const schema = yup
+  .object({
+    comment: yup.string(),
+    reason: yup
+      .object()
+      .shape({
+        label: yup.string().required("Reason is required"),
+        value: yup.string().required("Reason is required"),
+      })
+      .required("Reason is required"),
+  })
+  .required()
+
+type Inputs = yup.InferType<typeof schema>
+
+const RejectCustomerKyc = ({ close, kycVerification }: RejectKycProps) => {
+  const { mutateAsync, isLoading } = useVerifyKyc()
+  const { successToast } = useNotification()
+  const form = useForm<Inputs>({
+    resolver: yupResolver(schema),
+    mode: "onBlur",
+    defaultValues: {
+      comment: "",
+    },
+  })
+  async function onSubmit(values: yup.InferType<typeof schema>) {
+    try {
+      await mutateAsync({
+        verificationId: kycVerification?.id as string,
+        data: {
+          reason: `${values.reason.value}${
+            !!values?.comment && values?.comment !== ""
+              ? " - " + values?.comment
+              : ""
+          }`,
+          accepted: false,
+          status: "rejected",
+          customerTier: kycVerification?.upgradeTo,
+        },
+      })
+      successToast("Customer KYC has been rejected")
+      onClose()
+    } catch (e) {
+      console.error(e)
+    }
+  }
+
+  const onClose = () => {
+    form.reset()
+    close()
+  }
+  return (
+    <DialogContent className="sm:max-w-[662px]">
+      <DialogHeader>
+        <DialogTitle>
+          <Typography className="mb-[27px] text-lg" variant="p">
+            Reject KYC Submission
+          </Typography>
+        </DialogTitle>
+      </DialogHeader>
+      <Form {...form}>
+        <form onSubmit={form.handleSubmit(onSubmit)}>
+          <div className="mb-8">
+            <FormField
+              control={form.control}
+              name="reason"
+              render={({ field: { ref, ...rest } }) => (
+                <FormItem className="mb-10">
+                  <FormLabel className="font-semibold">Select Reason</FormLabel>
+                  <SelectInput
+                    placeholder="Select reason"
+                    options={reasonOptions}
+                    {...rest}
+                  />
+                  <p className="text-sm font-medium text-destructive">
+                    {form.formState.errors.reason?.message ||
+                      form.formState.errors.reason?.value?.message}
+                  </p>
+                </FormItem>
+              )}
+            />
+            <FormField
+              control={form.control}
+              name="comment"
+              render={({ field }) => (
+                <FormItem className="mb-10">
+                  <FormLabel className="font-semibold">
+                    Tell us what happened
+                  </FormLabel>
+                  <FormControl>
+                    <Textarea
+                      placeholder="Type in any helpful details here"
+                      className="resize-none"
+                      {...field}
+                    />
+                  </FormControl>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
+          </div>
+          <DialogFooter className="mt-14 grid grid-cols-4 gap-4">
+            <Button onClick={onClose} size="lg" variant="grey" type="button">
+              Cancel
+            </Button>
+            <Button
+              className="col-span-3"
+              size="lg"
+              variant="secondary"
+              type="submit"
+              loading={isLoading}
+            >
+              Reject KYC Submission
+            </Button>
+          </DialogFooter>
+        </form>
+      </Form>
+    </DialogContent>
+  )
+}
+
+export default RejectCustomerKyc

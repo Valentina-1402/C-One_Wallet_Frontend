@@ -1,0 +1,17 @@
+export const API_ENDPOINTS = {
+  CUSTOMER: "customers",
+  ORGANIZATION: "organization",
+  WALLET: "wallet",
+  WALLETPROVIDERS: "wallet-providers/core",
+  AUDITTRAILS: "audit-trails",
+  ORGANIZATIONMEMBER: "organization-member",
+  ACTIVITIES: "activities",
+  AUTH: "auth",
+  ADMIN: "admin",
+  UTILITY: "utility",
+  CARDS: "cards",
+  TRANSACTIONS: "transactions",
+  USERS: "users",
+  VERIFICATIONS: "verifications",
+  FORM_PROGRESS: "form-progress",
+}
